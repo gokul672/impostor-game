@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "01-01",
+    "name": "Chair",
+    "path": "assets/images/01-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-02",
+    "name": "Table",
+    "path": "assets/images/01-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-03",
+    "name": "Sofa",
+    "path": "assets/images/01-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-04",
+    "name": "Bed",
+    "path": "assets/images/01-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-05",
+    "name": "Cupboard",
+    "path": "assets/images/01-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-06",
+    "name": "Bookshelf",
+    "path": "assets/images/01-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-07",
+    "name": "Stool",
+    "path": "assets/images/01-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-08",
+    "name": "Bench",
+    "path": "assets/images/01-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-09",
+    "name": "Desk",
+    "path": "assets/images/01-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-10",
+    "name": "Wardrobe",
+    "path": "assets/images/01-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-11",
+    "name": "Dining Table",
+    "path": "assets/images/01-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-12",
+    "name": "Coffee Table",
+    "path": "assets/images/01-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-13",
+    "name": "TV Stand",
+    "path": "assets/images/01-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-14",
+    "name": "Rocking Chair",
+    "path": "assets/images/01-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-15",
+    "name": "Bean Bag",
+    "path": "assets/images/01-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-16",
+    "name": "Recliner",
+    "path": "assets/images/01-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-17",
+    "name": "Dressing Table",
+    "path": "assets/images/01-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-18",
+    "name": "Shoe Rack",
+    "path": "assets/images/01-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-19",
+    "name": "Bunk Bed",
+    "path": "assets/images/01-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "01-20",
+    "name": "Side Table",
+    "path": "assets/images/01-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-01",
+    "name": "Apple",
+    "path": "assets/images/02-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-02",
+    "name": "Banana",
+    "path": "assets/images/02-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-03",
+    "name": "Mango",
+    "path": "assets/images/02-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-04",
+    "name": "Orange",
+    "path": "assets/images/02-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-05",
+    "name": "Grapes",
+    "path": "assets/images/02-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-06",
+    "name": "Watermelon",
+    "path": "assets/images/02-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-07",
+    "name": "Pineapple",
+    "path": "assets/images/02-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-08",
+    "name": "Papaya",
+    "path": "assets/images/02-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-09",
+    "name": "Strawberry",
+    "path": "assets/images/02-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-10",
+    "name": "Guava",
+    "path": "assets/images/02-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-11",
+    "name": "Pomegranate",
+    "path": "assets/images/02-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-12",
+    "name": "Kiwi",
+    "path": "assets/images/02-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-13",
+    "name": "Dragon Fruit",
+    "path": "assets/images/02-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-14",
+    "name": "Peach",
+    "path": "assets/images/02-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-15",
+    "name": "Pear",
+    "path": "assets/images/02-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-16",
+    "name": "Cherry",
+    "path": "assets/images/02-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-17",
+    "name": "Jackfruit",
+    "path": "assets/images/02-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-18",
+    "name": "Coconut",
+    "path": "assets/images/02-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-19",
+    "name": "Lemon",
+    "path": "assets/images/02-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "02-20",
+    "name": "Custard Apple",
+    "path": "assets/images/02-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "03-01",
+    "name": "Carrot",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-02",
+    "name": "Potato",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-03",
+    "name": "Tomato",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-04",
+    "name": "Onion",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-05",
+    "name": "Cabbage",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-06",
+    "name": "Cauliflower",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-07",
+    "name": "Broccoli",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-08",
+    "name": "Cucumber",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-09",
+    "name": "Brinjal",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-10",
+    "name": "Pumpkin",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-11",
+    "name": "Radish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-12",
+    "name": "Beetroot",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-13",
+    "name": "Spinach",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-14",
+    "name": "Green Chilli",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-15",
+    "name": "Capsicum",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-16",
+    "name": "Bitter Gourd",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-17",
+    "name": "Drumstick",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-18",
+    "name": "Ladies' Finger",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-19",
+    "name": "Mushroom",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "03-20",
+    "name": "Garlic",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-01",
+    "name": "Lion",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-02",
+    "name": "Tiger",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-03",
+    "name": "Elephant",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-04",
+    "name": "Giraffe",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-05",
+    "name": "Zebra",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-06",
+    "name": "Bear",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-07",
+    "name": "Cheetah",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-08",
+    "name": "Leopard",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-09",
+    "name": "Wolf",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-10",
+    "name": "Fox",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-11",
+    "name": "Rhinoceros",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-12",
+    "name": "Hippopotamus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-13",
+    "name": "Deer",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-14",
+    "name": "Gorilla",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-15",
+    "name": "Kangaroo",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-16",
+    "name": "Panda",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-17",
+    "name": "Hyena",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-18",
+    "name": "Sloth",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-19",
+    "name": "Wild Boar",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "04-20",
+    "name": "Raccoon",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-01",
+    "name": "Parrot",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-02",
+    "name": "Peacock",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-03",
+    "name": "Crow",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-04",
+    "name": "Eagle",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-05",
+    "name": "Owl",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-06",
+    "name": "Pigeon",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-07",
+    "name": "Sparrow",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-08",
+    "name": "Flamingo",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-09",
+    "name": "Ostrich",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-10",
+    "name": "Penguin",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-11",
+    "name": "Duck",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-12",
+    "name": "Swan",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-13",
+    "name": "Woodpecker",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-14",
+    "name": "Kingfisher",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-15",
+    "name": "Pelican",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-16",
+    "name": "Toucan",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-17",
+    "name": "Vulture",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-18",
+    "name": "Hornbill",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-19",
+    "name": "Hummingbird",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "05-20",
+    "name": "Seagull",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-01",
+    "name": "Shark",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-02",
+    "name": "Dolphin",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-03",
+    "name": "Whale",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-04",
+    "name": "Octopus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-05",
+    "name": "Jellyfish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-06",
+    "name": "Crab",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-07",
+    "name": "Lobster",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-08",
+    "name": "Starfish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-09",
+    "name": "Seahorse",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-10",
+    "name": "Stingray",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-11",
+    "name": "Swordfish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-12",
+    "name": "Clownfish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-13",
+    "name": "Squid",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-14",
+    "name": "Sea Turtle",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-15",
+    "name": "Seal",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-16",
+    "name": "Walrus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-17",
+    "name": "Eel",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-18",
+    "name": "Pufferfish",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-19",
+    "name": "Shrimp",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "06-20",
+    "name": "Sea Urchin",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-01",
+    "name": "Car",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-02",
+    "name": "Bus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-03",
+    "name": "Motorcycle",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-04",
+    "name": "Bicycle",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-05",
+    "name": "Train",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-06",
+    "name": "Aeroplane",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-07",
+    "name": "Helicopter",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-08",
+    "name": "Ship",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-09",
+    "name": "Submarine",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-10",
+    "name": "Auto Rickshaw",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-11",
+    "name": "Tractor",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-12",
+    "name": "Truck",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-13",
+    "name": "Ambulance",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-14",
+    "name": "Fire Engine",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-15",
+    "name": "Scooter",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-16",
+    "name": "Van",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-17",
+    "name": "Jet Ski",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-18",
+    "name": "Sailboat",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-19",
+    "name": "Hot Air Balloon",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "07-20",
+    "name": "Tram",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "08-01",
+    "name": "Smartphone",
+    "path": "assets/images/08-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-02",
+    "name": "Laptop",
+    "path": "assets/images/08-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-03",
+    "name": "Television",
+    "path": "assets/images/08-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-04",
+    "name": "Tablet",
+    "path": "assets/images/08-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-05",
+    "name": "Smartwatch",
+    "path": "assets/images/08-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-06",
+    "name": "Camera",
+    "path": "assets/images/08-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-07",
+    "name": "Headphones",
+    "path": "assets/images/08-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-08",
+    "name": "Speaker",
+    "path": "assets/images/08-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-09",
+    "name": "Printer",
+    "path": "assets/images/08-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-10",
+    "name": "Scanner",
+    "path": "assets/images/08-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-11",
+    "name": "Projector",
+    "path": "assets/images/08-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-12",
+    "name": "Calculator",
+    "path": "assets/images/08-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-13",
+    "name": "Keyboard",
+    "path": "assets/images/08-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-14",
+    "name": "Computer Mouse",
+    "path": "assets/images/08-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-15",
+    "name": "Gaming Console",
+    "path": "assets/images/08-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-16",
+    "name": "Monitor",
+    "path": "assets/images/08-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-17",
+    "name": "Wi-Fi Router",
+    "path": "assets/images/08-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-18",
+    "name": "Microphone",
+    "path": "assets/images/08-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-19",
+    "name": "Power Bank",
+    "path": "assets/images/08-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "08-20",
+    "name": "Drone",
+    "path": "assets/images/08-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-01",
+    "name": "Knife",
+    "path": "assets/images/09-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-02",
+    "name": "Spoon",
+    "path": "assets/images/09-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-03",
+    "name": "Fork",
+    "path": "assets/images/09-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-04",
+    "name": "Plate",
+    "path": "assets/images/09-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-05",
+    "name": "Bowl",
+    "path": "assets/images/09-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-06",
+    "name": "Frying Pan",
+    "path": "assets/images/09-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-07",
+    "name": "Pressure Cooker",
+    "path": "assets/images/09-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-08",
+    "name": "Mixer Grinder",
+    "path": "assets/images/09-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-09",
+    "name": "Kettle",
+    "path": "assets/images/09-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-10",
+    "name": "Spatula",
+    "path": "assets/images/09-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-11",
+    "name": "Rolling Pin",
+    "path": "assets/images/09-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-12",
+    "name": "Chopping Board",
+    "path": "assets/images/09-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-13",
+    "name": "Strainer",
+    "path": "assets/images/09-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-14",
+    "name": "Grater",
+    "path": "assets/images/09-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-15",
+    "name": "Ladle",
+    "path": "assets/images/09-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-16",
+    "name": "Tongs",
+    "path": "assets/images/09-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-17",
+    "name": "Saucepan",
+    "path": "assets/images/09-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-18",
+    "name": "Peeler",
+    "path": "assets/images/09-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-19",
+    "name": "Whisk",
+    "path": "assets/images/09-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "09-20",
+    "name": "Measuring Cup",
+    "path": "assets/images/09-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-01",
+    "name": "Shirt",
+    "path": "assets/images/10-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-02",
+    "name": "T-Shirt",
+    "path": "assets/images/10-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-03",
+    "name": "Jeans",
+    "path": "assets/images/10-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-04",
+    "name": "Shorts",
+    "path": "assets/images/10-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-05",
+    "name": "Saree",
+    "path": "assets/images/10-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-06",
+    "name": "Dhoti",
+    "path": "assets/images/10-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-07",
+    "name": "Kurta",
+    "path": "assets/images/10-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-08",
+    "name": "Jacket",
+    "path": "assets/images/10-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-09",
+    "name": "Sweater",
+    "path": "assets/images/10-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-10",
+    "name": "Hoodie",
+    "path": "assets/images/10-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-11",
+    "name": "Suit",
+    "path": "assets/images/10-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-12",
+    "name": "Tie",
+    "path": "assets/images/10-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-13",
+    "name": "Socks",
+    "path": "assets/images/10-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-14",
+    "name": "Gloves",
+    "path": "assets/images/10-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-15",
+    "name": "Raincoat",
+    "path": "assets/images/10-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-16",
+    "name": "Skirt",
+    "path": "assets/images/10-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-17",
+    "name": "Blazer",
+    "path": "assets/images/10-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-18",
+    "name": "Pyjamas",
+    "path": "assets/images/10-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-19",
+    "name": "Scarf",
+    "path": "assets/images/10-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "10-20",
+    "name": "Tracksuit",
+    "path": "assets/images/10-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "11-01",
+    "name": "Cricket",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-02",
+    "name": "Football",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-03",
+    "name": "Basketball",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-04",
+    "name": "Tennis",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-05",
+    "name": "Badminton",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-06",
+    "name": "Volleyball",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-07",
+    "name": "Hockey",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-08",
+    "name": "Boxing",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-09",
+    "name": "Swimming",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-10",
+    "name": "Wrestling",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-11",
+    "name": "Archery",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-12",
+    "name": "Golf",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-13",
+    "name": "Table Tennis",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-14",
+    "name": "Kabaddi",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-15",
+    "name": "Cycling",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-16",
+    "name": "Baseball",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-17",
+    "name": "Rugby",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-18",
+    "name": "Weightlifting",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-19",
+    "name": "Fencing",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "11-20",
+    "name": "Formula 1",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "12-01",
+    "name": "Pen",
+    "path": "assets/images/12-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-02",
+    "name": "Pencil",
+    "path": "assets/images/12-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-03",
+    "name": "Eraser",
+    "path": "assets/images/12-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-04",
+    "name": "Sharpener",
+    "path": "assets/images/12-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-05",
+    "name": "Ruler",
+    "path": "assets/images/12-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-06",
+    "name": "Notebook",
+    "path": "assets/images/12-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-07",
+    "name": "Textbook",
+    "path": "assets/images/12-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-08",
+    "name": "School Bag",
+    "path": "assets/images/12-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-09",
+    "name": "Chalk",
+    "path": "assets/images/12-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-10",
+    "name": "Stapler",
+    "path": "assets/images/12-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-11",
+    "name": "Whiteboard",
+    "path": "assets/images/12-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-12",
+    "name": "Marker",
+    "path": "assets/images/12-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-13",
+    "name": "Compass",
+    "path": "assets/images/12-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-14",
+    "name": "Protractor",
+    "path": "assets/images/12-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-15",
+    "name": "Paper Clip",
+    "path": "assets/images/12-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-16",
+    "name": "Highlighter",
+    "path": "assets/images/12-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-17",
+    "name": "Scissors",
+    "path": "assets/images/12-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-18",
+    "name": "Glue Stick",
+    "path": "assets/images/12-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-19",
+    "name": "Clipboard",
+    "path": "assets/images/12-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "12-20",
+    "name": "Pencil Case",
+    "path": "assets/images/12-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "13-01",
+    "name": "Guitar",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-02",
+    "name": "Piano",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-03",
+    "name": "Violin",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-04",
+    "name": "Flute",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-05",
+    "name": "Trumpet",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-06",
+    "name": "Saxophone",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-07",
+    "name": "Drums",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-08",
+    "name": "Tabla",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-09",
+    "name": "Veena",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-10",
+    "name": "Harmonium",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-11",
+    "name": "Accordion",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-12",
+    "name": "Clarinet",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-13",
+    "name": "Sitar",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-14",
+    "name": "Mridangam",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-15",
+    "name": "Tambourine",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-16",
+    "name": "Ukulele",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-17",
+    "name": "Cello",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-18",
+    "name": "Harmonica",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-19",
+    "name": "Xylophone",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "13-20",
+    "name": "Nadaswaram",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "14-01",
+    "name": "Toothbrush",
+    "path": "assets/images/14-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-02",
+    "name": "Toothpaste",
+    "path": "assets/images/14-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-03",
+    "name": "Soap",
+    "path": "assets/images/14-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-04",
+    "name": "Shampoo",
+    "path": "assets/images/14-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-05",
+    "name": "Towel",
+    "path": "assets/images/14-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-06",
+    "name": "Comb",
+    "path": "assets/images/14-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-07",
+    "name": "Hair Dryer",
+    "path": "assets/images/14-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-08",
+    "name": "Bucket",
+    "path": "assets/images/14-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-09",
+    "name": "Mug",
+    "path": "assets/images/14-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-10",
+    "name": "Mirror",
+    "path": "assets/images/14-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-11",
+    "name": "Showerhead",
+    "path": "assets/images/14-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-12",
+    "name": "Razor",
+    "path": "assets/images/14-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-13",
+    "name": "Handwash",
+    "path": "assets/images/14-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-14",
+    "name": "Toilet Paper",
+    "path": "assets/images/14-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-15",
+    "name": "Bath Sponge",
+    "path": "assets/images/14-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-16",
+    "name": "Body Wash",
+    "path": "assets/images/14-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-17",
+    "name": "Mouthwash",
+    "path": "assets/images/14-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-18",
+    "name": "Toothbrush Holder",
+    "path": "assets/images/14-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-19",
+    "name": "Shower Curtain",
+    "path": "assets/images/14-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "14-20",
+    "name": "Toilet Brush",
+    "path": "assets/images/14-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-01",
+    "name": "Hammer",
+    "path": "assets/images/15-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-02",
+    "name": "Screwdriver",
+    "path": "assets/images/15-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-03",
+    "name": "Spanner",
+    "path": "assets/images/15-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-04",
+    "name": "Pliers",
+    "path": "assets/images/15-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-05",
+    "name": "Drill",
+    "path": "assets/images/15-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-06",
+    "name": "Saw",
+    "path": "assets/images/15-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-07",
+    "name": "Measuring Tape",
+    "path": "assets/images/15-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-08",
+    "name": "Axe",
+    "path": "assets/images/15-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-09",
+    "name": "Shovel",
+    "path": "assets/images/15-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-10",
+    "name": "Ladder",
+    "path": "assets/images/15-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-11",
+    "name": "G-Clamp",
+    "path": "assets/images/15-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-12",
+    "name": "Chisel",
+    "path": "assets/images/15-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-13",
+    "name": "Nail",
+    "path": "assets/images/15-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-14",
+    "name": "Screw",
+    "path": "assets/images/15-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-15",
+    "name": "Bolt",
+    "path": "assets/images/15-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-16",
+    "name": "Paint Roller",
+    "path": "assets/images/15-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-17",
+    "name": "Paintbrush",
+    "path": "assets/images/15-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-18",
+    "name": "Spirit Level",
+    "path": "assets/images/15-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-19",
+    "name": "Allen Key",
+    "path": "assets/images/15-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "15-20",
+    "name": "Toolbox",
+    "path": "assets/images/15-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "16-01",
+    "name": "Rose",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-02",
+    "name": "Lotus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-03",
+    "name": "Sunflower",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-04",
+    "name": "Jasmine",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-05",
+    "name": "Hibiscus",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-06",
+    "name": "Lily",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-07",
+    "name": "Tulip",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-08",
+    "name": "Orchid",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-09",
+    "name": "Marigold",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-10",
+    "name": "Lavender",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-11",
+    "name": "Daisy",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-12",
+    "name": "Chrysanthemum",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-13",
+    "name": "Daffodil",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-14",
+    "name": "Magnolia",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-15",
+    "name": "Bluebell",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-16",
+    "name": "Bougainvillea",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-17",
+    "name": "Poppy",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-18",
+    "name": "Dahlia",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-19",
+    "name": "Periwinkle",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "16-20",
+    "name": "Carnation",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "17-01",
+    "name": "Idli",
+    "path": "assets/images/17-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-02",
+    "name": "Dosa",
+    "path": "assets/images/17-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-03",
+    "name": "Pongal",
+    "path": "assets/images/17-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-04",
+    "name": "Vada",
+    "path": "assets/images/17-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-05",
+    "name": "Poori",
+    "path": "assets/images/17-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-06",
+    "name": "Chapati",
+    "path": "assets/images/17-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-07",
+    "name": "Biryani",
+    "path": "assets/images/17-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-08",
+    "name": "Parotta",
+    "path": "assets/images/17-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-09",
+    "name": "Samosa",
+    "path": "assets/images/17-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-10",
+    "name": "Kothu Parotta",
+    "path": "assets/images/17-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-11",
+    "name": "Upma",
+    "path": "assets/images/17-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-12",
+    "name": "Pani Puri",
+    "path": "assets/images/17-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-13",
+    "name": "Appam",
+    "path": "assets/images/17-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-14",
+    "name": "Idiyappam",
+    "path": "assets/images/17-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-15",
+    "name": "Puttu",
+    "path": "assets/images/17-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-16",
+    "name": "Rasam",
+    "path": "assets/images/17-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-17",
+    "name": "Sambar",
+    "path": "assets/images/17-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-18",
+    "name": "Dal",
+    "path": "assets/images/17-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-19",
+    "name": "Pulao",
+    "path": "assets/images/17-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "17-20",
+    "name": "Paneer Butter Masala",
+    "path": "assets/images/17-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-01",
+    "name": "Ice Cream",
+    "path": "assets/images/18-01.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-02",
+    "name": "Chocolate",
+    "path": "assets/images/18-02.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-03",
+    "name": "Cake",
+    "path": "assets/images/18-03.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-04",
+    "name": "Brownie",
+    "path": "assets/images/18-04.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-05",
+    "name": "Doughnut",
+    "path": "assets/images/18-05.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-06",
+    "name": "Cupcake",
+    "path": "assets/images/18-06.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-07",
+    "name": "Pudding",
+    "path": "assets/images/18-07.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-08",
+    "name": "Gulab Jamun",
+    "path": "assets/images/18-08.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-09",
+    "name": "Jalebi",
+    "path": "assets/images/18-09.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-10",
+    "name": "Laddu",
+    "path": "assets/images/18-10.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-11",
+    "name": "Mysore Pak",
+    "path": "assets/images/18-11.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-12",
+    "name": "Halwa",
+    "path": "assets/images/18-12.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-13",
+    "name": "Rasgulla",
+    "path": "assets/images/18-13.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-14",
+    "name": "Jangiri",
+    "path": "assets/images/18-14.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-15",
+    "name": "Payasam",
+    "path": "assets/images/18-15.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-16",
+    "name": "Kulfi",
+    "path": "assets/images/18-16.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-17",
+    "name": "Falooda",
+    "path": "assets/images/18-17.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-18",
+    "name": "Cheesecake",
+    "path": "assets/images/18-18.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-19",
+    "name": "Macaron",
+    "path": "assets/images/18-19.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "18-20",
+    "name": "Waffle",
+    "path": "assets/images/18-20.svg",
+    "source": "Original vector illustration",
+    "status": "included; not individually visually reviewed"
+  },
+  {
+    "id": "19-01",
+    "name": "Doctor",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-02",
+    "name": "Police Officer",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-03",
+    "name": "Teacher",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-04",
+    "name": "Firefighter",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-05",
+    "name": "Pilot",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-06",
+    "name": "Chef",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-07",
+    "name": "Farmer",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-08",
+    "name": "Photographer",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-09",
+    "name": "Carpenter",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-10",
+    "name": "Electrician",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-11",
+    "name": "Plumber",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-12",
+    "name": "Scientist",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-13",
+    "name": "Nurse",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-14",
+    "name": "Soldier",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-15",
+    "name": "Lawyer",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-16",
+    "name": "Mechanic",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-17",
+    "name": "Architect",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-18",
+    "name": "Barber",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-19",
+    "name": "Painter",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "19-20",
+    "name": "Dentist",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-01",
+    "name": "Hospital",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-02",
+    "name": "School",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-03",
+    "name": "Airport",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-04",
+    "name": "Railway Station",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-05",
+    "name": "Police Station",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-06",
+    "name": "Cinema Theatre",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-07",
+    "name": "Temple",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-08",
+    "name": "Church",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-09",
+    "name": "Mosque",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-10",
+    "name": "Restaurant",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-11",
+    "name": "Hotel",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-12",
+    "name": "Library",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-13",
+    "name": "Museum",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-14",
+    "name": "Shopping Mall",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-15",
+    "name": "Supermarket",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-16",
+    "name": "Bank",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-17",
+    "name": "Stadium",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-18",
+    "name": "Zoo",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-19",
+    "name": "Post Office",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  },
+  {
+    "id": "20-20",
+    "name": "Bus Station",
+    "path": null,
+    "source": null,
+    "status": "missing"
+  }
+]

@@ -1,0 +1,202 @@
+200 of 400 illustrations not included. Add original or properly licensed assets and update categories.json and image-manifest.json.
+
+03-01: Carrot
+03-02: Potato
+03-03: Tomato
+03-04: Onion
+03-05: Cabbage
+03-06: Cauliflower
+03-07: Broccoli
+03-08: Cucumber
+03-09: Brinjal
+03-10: Pumpkin
+03-11: Radish
+03-12: Beetroot
+03-13: Spinach
+03-14: Green Chilli
+03-15: Capsicum
+03-16: Bitter Gourd
+03-17: Drumstick
+03-18: Ladies' Finger
+03-19: Mushroom
+03-20: Garlic
+04-01: Lion
+04-02: Tiger
+04-03: Elephant
+04-04: Giraffe
+04-05: Zebra
+04-06: Bear
+04-07: Cheetah
+04-08: Leopard
+04-09: Wolf
+04-10: Fox
+04-11: Rhinoceros
+04-12: Hippopotamus
+04-13: Deer
+04-14: Gorilla
+04-15: Kangaroo
+04-16: Panda
+04-17: Hyena
+04-18: Sloth
+04-19: Wild Boar
+04-20: Raccoon
+05-01: Parrot
+05-02: Peacock
+05-03: Crow
+05-04: Eagle
+05-05: Owl
+05-06: Pigeon
+05-07: Sparrow
+05-08: Flamingo
+05-09: Ostrich
+05-10: Penguin
+05-11: Duck
+05-12: Swan
+05-13: Woodpecker
+05-14: Kingfisher
+05-15: Pelican
+05-16: Toucan
+05-17: Vulture
+05-18: Hornbill
+05-19: Hummingbird
+05-20: Seagull
+06-01: Shark
+06-02: Dolphin
+06-03: Whale
+06-04: Octopus
+06-05: Jellyfish
+06-06: Crab
+06-07: Lobster
+06-08: Starfish
+06-09: Seahorse
+06-10: Stingray
+06-11: Swordfish
+06-12: Clownfish
+06-13: Squid
+06-14: Sea Turtle
+06-15: Seal
+06-16: Walrus
+06-17: Eel
+06-18: Pufferfish
+06-19: Shrimp
+06-20: Sea Urchin
+07-01: Car
+07-02: Bus
+07-03: Motorcycle
+07-04: Bicycle
+07-05: Train
+07-06: Aeroplane
+07-07: Helicopter
+07-08: Ship
+07-09: Submarine
+07-10: Auto Rickshaw
+07-11: Tractor
+07-12: Truck
+07-13: Ambulance
+07-14: Fire Engine
+07-15: Scooter
+07-16: Van
+07-17: Jet Ski
+07-18: Sailboat
+07-19: Hot Air Balloon
+07-20: Tram
+11-01: Cricket
+11-02: Football
+11-03: Basketball
+11-04: Tennis
+11-05: Badminton
+11-06: Volleyball
+11-07: Hockey
+11-08: Boxing
+11-09: Swimming
+11-10: Wrestling
+11-11: Archery
+11-12: Golf
+11-13: Table Tennis
+11-14: Kabaddi
+11-15: Cycling
+11-16: Baseball
+11-17: Rugby
+11-18: Weightlifting
+11-19: Fencing
+11-20: Formula 1
+13-01: Guitar
+13-02: Piano
+13-03: Violin
+13-04: Flute
+13-05: Trumpet
+13-06: Saxophone
+13-07: Drums
+13-08: Tabla
+13-09: Veena
+13-10: Harmonium
+13-11: Accordion
+13-12: Clarinet
+13-13: Sitar
+13-14: Mridangam
+13-15: Tambourine
+13-16: Ukulele
+13-17: Cello
+13-18: Harmonica
+13-19: Xylophone
+13-20: Nadaswaram
+16-01: Rose
+16-02: Lotus
+16-03: Sunflower
+16-04: Jasmine
+16-05: Hibiscus
+16-06: Lily
+16-07: Tulip
+16-08: Orchid
+16-09: Marigold
+16-10: Lavender
+16-11: Daisy
+16-12: Chrysanthemum
+16-13: Daffodil
+16-14: Magnolia
+16-15: Bluebell
+16-16: Bougainvillea
+16-17: Poppy
+16-18: Dahlia
+16-19: Periwinkle
+16-20: Carnation
+19-01: Doctor
+19-02: Police Officer
+19-03: Teacher
+19-04: Firefighter
+19-05: Pilot
+19-06: Chef
+19-07: Farmer
+19-08: Photographer
+19-09: Carpenter
+19-10: Electrician
+19-11: Plumber
+19-12: Scientist
+19-13: Nurse
+19-14: Soldier
+19-15: Lawyer
+19-16: Mechanic
+19-17: Architect
+19-18: Barber
+19-19: Painter
+19-20: Dentist
+20-01: Hospital
+20-02: School
+20-03: Airport
+20-04: Railway Station
+20-05: Police Station
+20-06: Cinema Theatre
+20-07: Temple
+20-08: Church
+20-09: Mosque
+20-10: Restaurant
+20-11: Hotel
+20-12: Library
+20-13: Museum
+20-14: Shopping Mall
+20-15: Supermarket
+20-16: Bank
+20-17: Stadium
+20-18: Zoo
+20-19: Post Office
+20-20: Bus Station

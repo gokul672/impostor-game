@@ -1,0 +1,2922 @@
+[
+  {
+    "id": "01",
+    "name": "Household Furniture",
+    "items": [
+      {
+        "id": "01-01",
+        "name": "Chair",
+        "categoryId": "01",
+        "image": "assets/images/01-01.svg",
+        "alt": "Chair"
+      },
+      {
+        "id": "01-02",
+        "name": "Table",
+        "categoryId": "01",
+        "image": "assets/images/01-02.svg",
+        "alt": "Table"
+      },
+      {
+        "id": "01-03",
+        "name": "Sofa",
+        "categoryId": "01",
+        "image": "assets/images/01-03.svg",
+        "alt": "Sofa"
+      },
+      {
+        "id": "01-04",
+        "name": "Bed",
+        "categoryId": "01",
+        "image": "assets/images/01-04.svg",
+        "alt": "Bed"
+      },
+      {
+        "id": "01-05",
+        "name": "Cupboard",
+        "categoryId": "01",
+        "image": "assets/images/01-05.svg",
+        "alt": "Cupboard"
+      },
+      {
+        "id": "01-06",
+        "name": "Bookshelf",
+        "categoryId": "01",
+        "image": "assets/images/01-06.svg",
+        "alt": "Bookshelf"
+      },
+      {
+        "id": "01-07",
+        "name": "Stool",
+        "categoryId": "01",
+        "image": "assets/images/01-07.svg",
+        "alt": "Stool"
+      },
+      {
+        "id": "01-08",
+        "name": "Bench",
+        "categoryId": "01",
+        "image": "assets/images/01-08.svg",
+        "alt": "Bench"
+      },
+      {
+        "id": "01-09",
+        "name": "Desk",
+        "categoryId": "01",
+        "image": "assets/images/01-09.svg",
+        "alt": "Desk"
+      },
+      {
+        "id": "01-10",
+        "name": "Wardrobe",
+        "categoryId": "01",
+        "image": "assets/images/01-10.svg",
+        "alt": "Wardrobe"
+      },
+      {
+        "id": "01-11",
+        "name": "Dining Table",
+        "categoryId": "01",
+        "image": "assets/images/01-11.svg",
+        "alt": "Dining Table"
+      },
+      {
+        "id": "01-12",
+        "name": "Coffee Table",
+        "categoryId": "01",
+        "image": "assets/images/01-12.svg",
+        "alt": "Coffee Table"
+      },
+      {
+        "id": "01-13",
+        "name": "TV Stand",
+        "categoryId": "01",
+        "image": "assets/images/01-13.svg",
+        "alt": "TV Stand"
+      },
+      {
+        "id": "01-14",
+        "name": "Rocking Chair",
+        "categoryId": "01",
+        "image": "assets/images/01-14.svg",
+        "alt": "Rocking Chair"
+      },
+      {
+        "id": "01-15",
+        "name": "Bean Bag",
+        "categoryId": "01",
+        "image": "assets/images/01-15.svg",
+        "alt": "Bean Bag"
+      },
+      {
+        "id": "01-16",
+        "name": "Recliner",
+        "categoryId": "01",
+        "image": "assets/images/01-16.svg",
+        "alt": "Recliner"
+      },
+      {
+        "id": "01-17",
+        "name": "Dressing Table",
+        "categoryId": "01",
+        "image": "assets/images/01-17.svg",
+        "alt": "Dressing Table"
+      },
+      {
+        "id": "01-18",
+        "name": "Shoe Rack",
+        "categoryId": "01",
+        "image": "assets/images/01-18.svg",
+        "alt": "Shoe Rack"
+      },
+      {
+        "id": "01-19",
+        "name": "Bunk Bed",
+        "categoryId": "01",
+        "image": "assets/images/01-19.svg",
+        "alt": "Bunk Bed"
+      },
+      {
+        "id": "01-20",
+        "name": "Side Table",
+        "categoryId": "01",
+        "image": "assets/images/01-20.svg",
+        "alt": "Side Table"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "name": "Fruits",
+    "items": [
+      {
+        "id": "02-01",
+        "name": "Apple",
+        "categoryId": "02",
+        "image": "assets/images/02-01.svg",
+        "alt": "Apple"
+      },
+      {
+        "id": "02-02",
+        "name": "Banana",
+        "categoryId": "02",
+        "image": "assets/images/02-02.svg",
+        "alt": "Banana"
+      },
+      {
+        "id": "02-03",
+        "name": "Mango",
+        "categoryId": "02",
+        "image": "assets/images/02-03.svg",
+        "alt": "Mango"
+      },
+      {
+        "id": "02-04",
+        "name": "Orange",
+        "categoryId": "02",
+        "image": "assets/images/02-04.svg",
+        "alt": "Orange"
+      },
+      {
+        "id": "02-05",
+        "name": "Grapes",
+        "categoryId": "02",
+        "image": "assets/images/02-05.svg",
+        "alt": "Grapes"
+      },
+      {
+        "id": "02-06",
+        "name": "Watermelon",
+        "categoryId": "02",
+        "image": "assets/images/02-06.svg",
+        "alt": "Watermelon"
+      },
+      {
+        "id": "02-07",
+        "name": "Pineapple",
+        "categoryId": "02",
+        "image": "assets/images/02-07.svg",
+        "alt": "Pineapple"
+      },
+      {
+        "id": "02-08",
+        "name": "Papaya",
+        "categoryId": "02",
+        "image": "assets/images/02-08.svg",
+        "alt": "Papaya"
+      },
+      {
+        "id": "02-09",
+        "name": "Strawberry",
+        "categoryId": "02",
+        "image": "assets/images/02-09.svg",
+        "alt": "Strawberry"
+      },
+      {
+        "id": "02-10",
+        "name": "Guava",
+        "categoryId": "02",
+        "image": "assets/images/02-10.svg",
+        "alt": "Guava"
+      },
+      {
+        "id": "02-11",
+        "name": "Pomegranate",
+        "categoryId": "02",
+        "image": "assets/images/02-11.svg",
+        "alt": "Pomegranate"
+      },
+      {
+        "id": "02-12",
+        "name": "Kiwi",
+        "categoryId": "02",
+        "image": "assets/images/02-12.svg",
+        "alt": "Kiwi"
+      },
+      {
+        "id": "02-13",
+        "name": "Dragon Fruit",
+        "categoryId": "02",
+        "image": "assets/images/02-13.svg",
+        "alt": "Dragon Fruit"
+      },
+      {
+        "id": "02-14",
+        "name": "Peach",
+        "categoryId": "02",
+        "image": "assets/images/02-14.svg",
+        "alt": "Peach"
+      },
+      {
+        "id": "02-15",
+        "name": "Pear",
+        "categoryId": "02",
+        "image": "assets/images/02-15.svg",
+        "alt": "Pear"
+      },
+      {
+        "id": "02-16",
+        "name": "Cherry",
+        "categoryId": "02",
+        "image": "assets/images/02-16.svg",
+        "alt": "Cherry"
+      },
+      {
+        "id": "02-17",
+        "name": "Jackfruit",
+        "categoryId": "02",
+        "image": "assets/images/02-17.svg",
+        "alt": "Jackfruit"
+      },
+      {
+        "id": "02-18",
+        "name": "Coconut",
+        "categoryId": "02",
+        "image": "assets/images/02-18.svg",
+        "alt": "Coconut"
+      },
+      {
+        "id": "02-19",
+        "name": "Lemon",
+        "categoryId": "02",
+        "image": "assets/images/02-19.svg",
+        "alt": "Lemon"
+      },
+      {
+        "id": "02-20",
+        "name": "Custard Apple",
+        "categoryId": "02",
+        "image": "assets/images/02-20.svg",
+        "alt": "Custard Apple"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "name": "Vegetables",
+    "items": [
+      {
+        "id": "03-01",
+        "name": "Carrot",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Carrot"
+      },
+      {
+        "id": "03-02",
+        "name": "Potato",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Potato"
+      },
+      {
+        "id": "03-03",
+        "name": "Tomato",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Tomato"
+      },
+      {
+        "id": "03-04",
+        "name": "Onion",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Onion"
+      },
+      {
+        "id": "03-05",
+        "name": "Cabbage",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Cabbage"
+      },
+      {
+        "id": "03-06",
+        "name": "Cauliflower",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Cauliflower"
+      },
+      {
+        "id": "03-07",
+        "name": "Broccoli",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Broccoli"
+      },
+      {
+        "id": "03-08",
+        "name": "Cucumber",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Cucumber"
+      },
+      {
+        "id": "03-09",
+        "name": "Brinjal",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Brinjal"
+      },
+      {
+        "id": "03-10",
+        "name": "Pumpkin",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Pumpkin"
+      },
+      {
+        "id": "03-11",
+        "name": "Radish",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Radish"
+      },
+      {
+        "id": "03-12",
+        "name": "Beetroot",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Beetroot"
+      },
+      {
+        "id": "03-13",
+        "name": "Spinach",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Spinach"
+      },
+      {
+        "id": "03-14",
+        "name": "Green Chilli",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Green Chilli"
+      },
+      {
+        "id": "03-15",
+        "name": "Capsicum",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Capsicum"
+      },
+      {
+        "id": "03-16",
+        "name": "Bitter Gourd",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Bitter Gourd"
+      },
+      {
+        "id": "03-17",
+        "name": "Drumstick",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Drumstick"
+      },
+      {
+        "id": "03-18",
+        "name": "Ladies' Finger",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Ladies' Finger"
+      },
+      {
+        "id": "03-19",
+        "name": "Mushroom",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Mushroom"
+      },
+      {
+        "id": "03-20",
+        "name": "Garlic",
+        "categoryId": "03",
+        "image": null,
+        "alt": "Garlic"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "name": "Wild Animals",
+    "items": [
+      {
+        "id": "04-01",
+        "name": "Lion",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Lion"
+      },
+      {
+        "id": "04-02",
+        "name": "Tiger",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Tiger"
+      },
+      {
+        "id": "04-03",
+        "name": "Elephant",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Elephant"
+      },
+      {
+        "id": "04-04",
+        "name": "Giraffe",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Giraffe"
+      },
+      {
+        "id": "04-05",
+        "name": "Zebra",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Zebra"
+      },
+      {
+        "id": "04-06",
+        "name": "Bear",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Bear"
+      },
+      {
+        "id": "04-07",
+        "name": "Cheetah",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Cheetah"
+      },
+      {
+        "id": "04-08",
+        "name": "Leopard",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Leopard"
+      },
+      {
+        "id": "04-09",
+        "name": "Wolf",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Wolf"
+      },
+      {
+        "id": "04-10",
+        "name": "Fox",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Fox"
+      },
+      {
+        "id": "04-11",
+        "name": "Rhinoceros",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Rhinoceros"
+      },
+      {
+        "id": "04-12",
+        "name": "Hippopotamus",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Hippopotamus"
+      },
+      {
+        "id": "04-13",
+        "name": "Deer",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Deer"
+      },
+      {
+        "id": "04-14",
+        "name": "Gorilla",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Gorilla"
+      },
+      {
+        "id": "04-15",
+        "name": "Kangaroo",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Kangaroo"
+      },
+      {
+        "id": "04-16",
+        "name": "Panda",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Panda"
+      },
+      {
+        "id": "04-17",
+        "name": "Hyena",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Hyena"
+      },
+      {
+        "id": "04-18",
+        "name": "Sloth",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Sloth"
+      },
+      {
+        "id": "04-19",
+        "name": "Wild Boar",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Wild Boar"
+      },
+      {
+        "id": "04-20",
+        "name": "Raccoon",
+        "categoryId": "04",
+        "image": null,
+        "alt": "Raccoon"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "name": "Birds",
+    "items": [
+      {
+        "id": "05-01",
+        "name": "Parrot",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Parrot"
+      },
+      {
+        "id": "05-02",
+        "name": "Peacock",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Peacock"
+      },
+      {
+        "id": "05-03",
+        "name": "Crow",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Crow"
+      },
+      {
+        "id": "05-04",
+        "name": "Eagle",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Eagle"
+      },
+      {
+        "id": "05-05",
+        "name": "Owl",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Owl"
+      },
+      {
+        "id": "05-06",
+        "name": "Pigeon",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Pigeon"
+      },
+      {
+        "id": "05-07",
+        "name": "Sparrow",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Sparrow"
+      },
+      {
+        "id": "05-08",
+        "name": "Flamingo",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Flamingo"
+      },
+      {
+        "id": "05-09",
+        "name": "Ostrich",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Ostrich"
+      },
+      {
+        "id": "05-10",
+        "name": "Penguin",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Penguin"
+      },
+      {
+        "id": "05-11",
+        "name": "Duck",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Duck"
+      },
+      {
+        "id": "05-12",
+        "name": "Swan",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Swan"
+      },
+      {
+        "id": "05-13",
+        "name": "Woodpecker",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Woodpecker"
+      },
+      {
+        "id": "05-14",
+        "name": "Kingfisher",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Kingfisher"
+      },
+      {
+        "id": "05-15",
+        "name": "Pelican",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Pelican"
+      },
+      {
+        "id": "05-16",
+        "name": "Toucan",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Toucan"
+      },
+      {
+        "id": "05-17",
+        "name": "Vulture",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Vulture"
+      },
+      {
+        "id": "05-18",
+        "name": "Hornbill",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Hornbill"
+      },
+      {
+        "id": "05-19",
+        "name": "Hummingbird",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Hummingbird"
+      },
+      {
+        "id": "05-20",
+        "name": "Seagull",
+        "categoryId": "05",
+        "image": null,
+        "alt": "Seagull"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "name": "Sea Animals",
+    "items": [
+      {
+        "id": "06-01",
+        "name": "Shark",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Shark"
+      },
+      {
+        "id": "06-02",
+        "name": "Dolphin",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Dolphin"
+      },
+      {
+        "id": "06-03",
+        "name": "Whale",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Whale"
+      },
+      {
+        "id": "06-04",
+        "name": "Octopus",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Octopus"
+      },
+      {
+        "id": "06-05",
+        "name": "Jellyfish",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Jellyfish"
+      },
+      {
+        "id": "06-06",
+        "name": "Crab",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Crab"
+      },
+      {
+        "id": "06-07",
+        "name": "Lobster",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Lobster"
+      },
+      {
+        "id": "06-08",
+        "name": "Starfish",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Starfish"
+      },
+      {
+        "id": "06-09",
+        "name": "Seahorse",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Seahorse"
+      },
+      {
+        "id": "06-10",
+        "name": "Stingray",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Stingray"
+      },
+      {
+        "id": "06-11",
+        "name": "Swordfish",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Swordfish"
+      },
+      {
+        "id": "06-12",
+        "name": "Clownfish",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Clownfish"
+      },
+      {
+        "id": "06-13",
+        "name": "Squid",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Squid"
+      },
+      {
+        "id": "06-14",
+        "name": "Sea Turtle",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Sea Turtle"
+      },
+      {
+        "id": "06-15",
+        "name": "Seal",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Seal"
+      },
+      {
+        "id": "06-16",
+        "name": "Walrus",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Walrus"
+      },
+      {
+        "id": "06-17",
+        "name": "Eel",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Eel"
+      },
+      {
+        "id": "06-18",
+        "name": "Pufferfish",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Pufferfish"
+      },
+      {
+        "id": "06-19",
+        "name": "Shrimp",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Shrimp"
+      },
+      {
+        "id": "06-20",
+        "name": "Sea Urchin",
+        "categoryId": "06",
+        "image": null,
+        "alt": "Sea Urchin"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "Vehicles and Transportation",
+    "items": [
+      {
+        "id": "07-01",
+        "name": "Car",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Car"
+      },
+      {
+        "id": "07-02",
+        "name": "Bus",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Bus"
+      },
+      {
+        "id": "07-03",
+        "name": "Motorcycle",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Motorcycle"
+      },
+      {
+        "id": "07-04",
+        "name": "Bicycle",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Bicycle"
+      },
+      {
+        "id": "07-05",
+        "name": "Train",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Train"
+      },
+      {
+        "id": "07-06",
+        "name": "Aeroplane",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Aeroplane"
+      },
+      {
+        "id": "07-07",
+        "name": "Helicopter",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Helicopter"
+      },
+      {
+        "id": "07-08",
+        "name": "Ship",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Ship"
+      },
+      {
+        "id": "07-09",
+        "name": "Submarine",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Submarine"
+      },
+      {
+        "id": "07-10",
+        "name": "Auto Rickshaw",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Auto Rickshaw"
+      },
+      {
+        "id": "07-11",
+        "name": "Tractor",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Tractor"
+      },
+      {
+        "id": "07-12",
+        "name": "Truck",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Truck"
+      },
+      {
+        "id": "07-13",
+        "name": "Ambulance",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Ambulance"
+      },
+      {
+        "id": "07-14",
+        "name": "Fire Engine",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Fire Engine"
+      },
+      {
+        "id": "07-15",
+        "name": "Scooter",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Scooter"
+      },
+      {
+        "id": "07-16",
+        "name": "Van",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Van"
+      },
+      {
+        "id": "07-17",
+        "name": "Jet Ski",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Jet Ski"
+      },
+      {
+        "id": "07-18",
+        "name": "Sailboat",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Sailboat"
+      },
+      {
+        "id": "07-19",
+        "name": "Hot Air Balloon",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Hot Air Balloon"
+      },
+      {
+        "id": "07-20",
+        "name": "Tram",
+        "categoryId": "07",
+        "image": null,
+        "alt": "Tram"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "name": "Electronic Devices",
+    "items": [
+      {
+        "id": "08-01",
+        "name": "Smartphone",
+        "categoryId": "08",
+        "image": "assets/images/08-01.svg",
+        "alt": "Smartphone"
+      },
+      {
+        "id": "08-02",
+        "name": "Laptop",
+        "categoryId": "08",
+        "image": "assets/images/08-02.svg",
+        "alt": "Laptop"
+      },
+      {
+        "id": "08-03",
+        "name": "Television",
+        "categoryId": "08",
+        "image": "assets/images/08-03.svg",
+        "alt": "Television"
+      },
+      {
+        "id": "08-04",
+        "name": "Tablet",
+        "categoryId": "08",
+        "image": "assets/images/08-04.svg",
+        "alt": "Tablet"
+      },
+      {
+        "id": "08-05",
+        "name": "Smartwatch",
+        "categoryId": "08",
+        "image": "assets/images/08-05.svg",
+        "alt": "Smartwatch"
+      },
+      {
+        "id": "08-06",
+        "name": "Camera",
+        "categoryId": "08",
+        "image": "assets/images/08-06.svg",
+        "alt": "Camera"
+      },
+      {
+        "id": "08-07",
+        "name": "Headphones",
+        "categoryId": "08",
+        "image": "assets/images/08-07.svg",
+        "alt": "Headphones"
+      },
+      {
+        "id": "08-08",
+        "name": "Speaker",
+        "categoryId": "08",
+        "image": "assets/images/08-08.svg",
+        "alt": "Speaker"
+      },
+      {
+        "id": "08-09",
+        "name": "Printer",
+        "categoryId": "08",
+        "image": "assets/images/08-09.svg",
+        "alt": "Printer"
+      },
+      {
+        "id": "08-10",
+        "name": "Scanner",
+        "categoryId": "08",
+        "image": "assets/images/08-10.svg",
+        "alt": "Scanner"
+      },
+      {
+        "id": "08-11",
+        "name": "Projector",
+        "categoryId": "08",
+        "image": "assets/images/08-11.svg",
+        "alt": "Projector"
+      },
+      {
+        "id": "08-12",
+        "name": "Calculator",
+        "categoryId": "08",
+        "image": "assets/images/08-12.svg",
+        "alt": "Calculator"
+      },
+      {
+        "id": "08-13",
+        "name": "Keyboard",
+        "categoryId": "08",
+        "image": "assets/images/08-13.svg",
+        "alt": "Keyboard"
+      },
+      {
+        "id": "08-14",
+        "name": "Computer Mouse",
+        "categoryId": "08",
+        "image": "assets/images/08-14.svg",
+        "alt": "Computer Mouse"
+      },
+      {
+        "id": "08-15",
+        "name": "Gaming Console",
+        "categoryId": "08",
+        "image": "assets/images/08-15.svg",
+        "alt": "Gaming Console"
+      },
+      {
+        "id": "08-16",
+        "name": "Monitor",
+        "categoryId": "08",
+        "image": "assets/images/08-16.svg",
+        "alt": "Monitor"
+      },
+      {
+        "id": "08-17",
+        "name": "Wi-Fi Router",
+        "categoryId": "08",
+        "image": "assets/images/08-17.svg",
+        "alt": "Wi-Fi Router"
+      },
+      {
+        "id": "08-18",
+        "name": "Microphone",
+        "categoryId": "08",
+        "image": "assets/images/08-18.svg",
+        "alt": "Microphone"
+      },
+      {
+        "id": "08-19",
+        "name": "Power Bank",
+        "categoryId": "08",
+        "image": "assets/images/08-19.svg",
+        "alt": "Power Bank"
+      },
+      {
+        "id": "08-20",
+        "name": "Drone",
+        "categoryId": "08",
+        "image": "assets/images/08-20.svg",
+        "alt": "Drone"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "name": "Kitchen Utensils and Equipment",
+    "items": [
+      {
+        "id": "09-01",
+        "name": "Knife",
+        "categoryId": "09",
+        "image": "assets/images/09-01.svg",
+        "alt": "Knife"
+      },
+      {
+        "id": "09-02",
+        "name": "Spoon",
+        "categoryId": "09",
+        "image": "assets/images/09-02.svg",
+        "alt": "Spoon"
+      },
+      {
+        "id": "09-03",
+        "name": "Fork",
+        "categoryId": "09",
+        "image": "assets/images/09-03.svg",
+        "alt": "Fork"
+      },
+      {
+        "id": "09-04",
+        "name": "Plate",
+        "categoryId": "09",
+        "image": "assets/images/09-04.svg",
+        "alt": "Plate"
+      },
+      {
+        "id": "09-05",
+        "name": "Bowl",
+        "categoryId": "09",
+        "image": "assets/images/09-05.svg",
+        "alt": "Bowl"
+      },
+      {
+        "id": "09-06",
+        "name": "Frying Pan",
+        "categoryId": "09",
+        "image": "assets/images/09-06.svg",
+        "alt": "Frying Pan"
+      },
+      {
+        "id": "09-07",
+        "name": "Pressure Cooker",
+        "categoryId": "09",
+        "image": "assets/images/09-07.svg",
+        "alt": "Pressure Cooker"
+      },
+      {
+        "id": "09-08",
+        "name": "Mixer Grinder",
+        "categoryId": "09",
+        "image": "assets/images/09-08.svg",
+        "alt": "Mixer Grinder"
+      },
+      {
+        "id": "09-09",
+        "name": "Kettle",
+        "categoryId": "09",
+        "image": "assets/images/09-09.svg",
+        "alt": "Kettle"
+      },
+      {
+        "id": "09-10",
+        "name": "Spatula",
+        "categoryId": "09",
+        "image": "assets/images/09-10.svg",
+        "alt": "Spatula"
+      },
+      {
+        "id": "09-11",
+        "name": "Rolling Pin",
+        "categoryId": "09",
+        "image": "assets/images/09-11.svg",
+        "alt": "Rolling Pin"
+      },
+      {
+        "id": "09-12",
+        "name": "Chopping Board",
+        "categoryId": "09",
+        "image": "assets/images/09-12.svg",
+        "alt": "Chopping Board"
+      },
+      {
+        "id": "09-13",
+        "name": "Strainer",
+        "categoryId": "09",
+        "image": "assets/images/09-13.svg",
+        "alt": "Strainer"
+      },
+      {
+        "id": "09-14",
+        "name": "Grater",
+        "categoryId": "09",
+        "image": "assets/images/09-14.svg",
+        "alt": "Grater"
+      },
+      {
+        "id": "09-15",
+        "name": "Ladle",
+        "categoryId": "09",
+        "image": "assets/images/09-15.svg",
+        "alt": "Ladle"
+      },
+      {
+        "id": "09-16",
+        "name": "Tongs",
+        "categoryId": "09",
+        "image": "assets/images/09-16.svg",
+        "alt": "Tongs"
+      },
+      {
+        "id": "09-17",
+        "name": "Saucepan",
+        "categoryId": "09",
+        "image": "assets/images/09-17.svg",
+        "alt": "Saucepan"
+      },
+      {
+        "id": "09-18",
+        "name": "Peeler",
+        "categoryId": "09",
+        "image": "assets/images/09-18.svg",
+        "alt": "Peeler"
+      },
+      {
+        "id": "09-19",
+        "name": "Whisk",
+        "categoryId": "09",
+        "image": "assets/images/09-19.svg",
+        "alt": "Whisk"
+      },
+      {
+        "id": "09-20",
+        "name": "Measuring Cup",
+        "categoryId": "09",
+        "image": "assets/images/09-20.svg",
+        "alt": "Measuring Cup"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Clothing",
+    "items": [
+      {
+        "id": "10-01",
+        "name": "Shirt",
+        "categoryId": "10",
+        "image": "assets/images/10-01.svg",
+        "alt": "Shirt"
+      },
+      {
+        "id": "10-02",
+        "name": "T-Shirt",
+        "categoryId": "10",
+        "image": "assets/images/10-02.svg",
+        "alt": "T-Shirt"
+      },
+      {
+        "id": "10-03",
+        "name": "Jeans",
+        "categoryId": "10",
+        "image": "assets/images/10-03.svg",
+        "alt": "Jeans"
+      },
+      {
+        "id": "10-04",
+        "name": "Shorts",
+        "categoryId": "10",
+        "image": "assets/images/10-04.svg",
+        "alt": "Shorts"
+      },
+      {
+        "id": "10-05",
+        "name": "Saree",
+        "categoryId": "10",
+        "image": "assets/images/10-05.svg",
+        "alt": "Saree"
+      },
+      {
+        "id": "10-06",
+        "name": "Dhoti",
+        "categoryId": "10",
+        "image": "assets/images/10-06.svg",
+        "alt": "Dhoti"
+      },
+      {
+        "id": "10-07",
+        "name": "Kurta",
+        "categoryId": "10",
+        "image": "assets/images/10-07.svg",
+        "alt": "Kurta"
+      },
+      {
+        "id": "10-08",
+        "name": "Jacket",
+        "categoryId": "10",
+        "image": "assets/images/10-08.svg",
+        "alt": "Jacket"
+      },
+      {
+        "id": "10-09",
+        "name": "Sweater",
+        "categoryId": "10",
+        "image": "assets/images/10-09.svg",
+        "alt": "Sweater"
+      },
+      {
+        "id": "10-10",
+        "name": "Hoodie",
+        "categoryId": "10",
+        "image": "assets/images/10-10.svg",
+        "alt": "Hoodie"
+      },
+      {
+        "id": "10-11",
+        "name": "Suit",
+        "categoryId": "10",
+        "image": "assets/images/10-11.svg",
+        "alt": "Suit"
+      },
+      {
+        "id": "10-12",
+        "name": "Tie",
+        "categoryId": "10",
+        "image": "assets/images/10-12.svg",
+        "alt": "Tie"
+      },
+      {
+        "id": "10-13",
+        "name": "Socks",
+        "categoryId": "10",
+        "image": "assets/images/10-13.svg",
+        "alt": "Socks"
+      },
+      {
+        "id": "10-14",
+        "name": "Gloves",
+        "categoryId": "10",
+        "image": "assets/images/10-14.svg",
+        "alt": "Gloves"
+      },
+      {
+        "id": "10-15",
+        "name": "Raincoat",
+        "categoryId": "10",
+        "image": "assets/images/10-15.svg",
+        "alt": "Raincoat"
+      },
+      {
+        "id": "10-16",
+        "name": "Skirt",
+        "categoryId": "10",
+        "image": "assets/images/10-16.svg",
+        "alt": "Skirt"
+      },
+      {
+        "id": "10-17",
+        "name": "Blazer",
+        "categoryId": "10",
+        "image": "assets/images/10-17.svg",
+        "alt": "Blazer"
+      },
+      {
+        "id": "10-18",
+        "name": "Pyjamas",
+        "categoryId": "10",
+        "image": "assets/images/10-18.svg",
+        "alt": "Pyjamas"
+      },
+      {
+        "id": "10-19",
+        "name": "Scarf",
+        "categoryId": "10",
+        "image": "assets/images/10-19.svg",
+        "alt": "Scarf"
+      },
+      {
+        "id": "10-20",
+        "name": "Tracksuit",
+        "categoryId": "10",
+        "image": "assets/images/10-20.svg",
+        "alt": "Tracksuit"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Sports",
+    "items": [
+      {
+        "id": "11-01",
+        "name": "Cricket",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Cricket"
+      },
+      {
+        "id": "11-02",
+        "name": "Football",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Football"
+      },
+      {
+        "id": "11-03",
+        "name": "Basketball",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Basketball"
+      },
+      {
+        "id": "11-04",
+        "name": "Tennis",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Tennis"
+      },
+      {
+        "id": "11-05",
+        "name": "Badminton",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Badminton"
+      },
+      {
+        "id": "11-06",
+        "name": "Volleyball",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Volleyball"
+      },
+      {
+        "id": "11-07",
+        "name": "Hockey",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Hockey"
+      },
+      {
+        "id": "11-08",
+        "name": "Boxing",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Boxing"
+      },
+      {
+        "id": "11-09",
+        "name": "Swimming",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Swimming"
+      },
+      {
+        "id": "11-10",
+        "name": "Wrestling",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Wrestling"
+      },
+      {
+        "id": "11-11",
+        "name": "Archery",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Archery"
+      },
+      {
+        "id": "11-12",
+        "name": "Golf",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Golf"
+      },
+      {
+        "id": "11-13",
+        "name": "Table Tennis",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Table Tennis"
+      },
+      {
+        "id": "11-14",
+        "name": "Kabaddi",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Kabaddi"
+      },
+      {
+        "id": "11-15",
+        "name": "Cycling",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Cycling"
+      },
+      {
+        "id": "11-16",
+        "name": "Baseball",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Baseball"
+      },
+      {
+        "id": "11-17",
+        "name": "Rugby",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Rugby"
+      },
+      {
+        "id": "11-18",
+        "name": "Weightlifting",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Weightlifting"
+      },
+      {
+        "id": "11-19",
+        "name": "Fencing",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Fencing"
+      },
+      {
+        "id": "11-20",
+        "name": "Formula 1",
+        "categoryId": "11",
+        "image": null,
+        "alt": "Formula 1"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "School and Office Supplies",
+    "items": [
+      {
+        "id": "12-01",
+        "name": "Pen",
+        "categoryId": "12",
+        "image": "assets/images/12-01.svg",
+        "alt": "Pen"
+      },
+      {
+        "id": "12-02",
+        "name": "Pencil",
+        "categoryId": "12",
+        "image": "assets/images/12-02.svg",
+        "alt": "Pencil"
+      },
+      {
+        "id": "12-03",
+        "name": "Eraser",
+        "categoryId": "12",
+        "image": "assets/images/12-03.svg",
+        "alt": "Eraser"
+      },
+      {
+        "id": "12-04",
+        "name": "Sharpener",
+        "categoryId": "12",
+        "image": "assets/images/12-04.svg",
+        "alt": "Sharpener"
+      },
+      {
+        "id": "12-05",
+        "name": "Ruler",
+        "categoryId": "12",
+        "image": "assets/images/12-05.svg",
+        "alt": "Ruler"
+      },
+      {
+        "id": "12-06",
+        "name": "Notebook",
+        "categoryId": "12",
+        "image": "assets/images/12-06.svg",
+        "alt": "Notebook"
+      },
+      {
+        "id": "12-07",
+        "name": "Textbook",
+        "categoryId": "12",
+        "image": "assets/images/12-07.svg",
+        "alt": "Textbook"
+      },
+      {
+        "id": "12-08",
+        "name": "School Bag",
+        "categoryId": "12",
+        "image": "assets/images/12-08.svg",
+        "alt": "School Bag"
+      },
+      {
+        "id": "12-09",
+        "name": "Chalk",
+        "categoryId": "12",
+        "image": "assets/images/12-09.svg",
+        "alt": "Chalk"
+      },
+      {
+        "id": "12-10",
+        "name": "Stapler",
+        "categoryId": "12",
+        "image": "assets/images/12-10.svg",
+        "alt": "Stapler"
+      },
+      {
+        "id": "12-11",
+        "name": "Whiteboard",
+        "categoryId": "12",
+        "image": "assets/images/12-11.svg",
+        "alt": "Whiteboard"
+      },
+      {
+        "id": "12-12",
+        "name": "Marker",
+        "categoryId": "12",
+        "image": "assets/images/12-12.svg",
+        "alt": "Marker"
+      },
+      {
+        "id": "12-13",
+        "name": "Compass",
+        "categoryId": "12",
+        "image": "assets/images/12-13.svg",
+        "alt": "Compass"
+      },
+      {
+        "id": "12-14",
+        "name": "Protractor",
+        "categoryId": "12",
+        "image": "assets/images/12-14.svg",
+        "alt": "Protractor"
+      },
+      {
+        "id": "12-15",
+        "name": "Paper Clip",
+        "categoryId": "12",
+        "image": "assets/images/12-15.svg",
+        "alt": "Paper Clip"
+      },
+      {
+        "id": "12-16",
+        "name": "Highlighter",
+        "categoryId": "12",
+        "image": "assets/images/12-16.svg",
+        "alt": "Highlighter"
+      },
+      {
+        "id": "12-17",
+        "name": "Scissors",
+        "categoryId": "12",
+        "image": "assets/images/12-17.svg",
+        "alt": "Scissors"
+      },
+      {
+        "id": "12-18",
+        "name": "Glue Stick",
+        "categoryId": "12",
+        "image": "assets/images/12-18.svg",
+        "alt": "Glue Stick"
+      },
+      {
+        "id": "12-19",
+        "name": "Clipboard",
+        "categoryId": "12",
+        "image": "assets/images/12-19.svg",
+        "alt": "Clipboard"
+      },
+      {
+        "id": "12-20",
+        "name": "Pencil Case",
+        "categoryId": "12",
+        "image": "assets/images/12-20.svg",
+        "alt": "Pencil Case"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Musical Instruments",
+    "items": [
+      {
+        "id": "13-01",
+        "name": "Guitar",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Guitar"
+      },
+      {
+        "id": "13-02",
+        "name": "Piano",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Piano"
+      },
+      {
+        "id": "13-03",
+        "name": "Violin",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Violin"
+      },
+      {
+        "id": "13-04",
+        "name": "Flute",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Flute"
+      },
+      {
+        "id": "13-05",
+        "name": "Trumpet",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Trumpet"
+      },
+      {
+        "id": "13-06",
+        "name": "Saxophone",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Saxophone"
+      },
+      {
+        "id": "13-07",
+        "name": "Drums",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Drums"
+      },
+      {
+        "id": "13-08",
+        "name": "Tabla",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Tabla"
+      },
+      {
+        "id": "13-09",
+        "name": "Veena",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Veena"
+      },
+      {
+        "id": "13-10",
+        "name": "Harmonium",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Harmonium"
+      },
+      {
+        "id": "13-11",
+        "name": "Accordion",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Accordion"
+      },
+      {
+        "id": "13-12",
+        "name": "Clarinet",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Clarinet"
+      },
+      {
+        "id": "13-13",
+        "name": "Sitar",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Sitar"
+      },
+      {
+        "id": "13-14",
+        "name": "Mridangam",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Mridangam"
+      },
+      {
+        "id": "13-15",
+        "name": "Tambourine",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Tambourine"
+      },
+      {
+        "id": "13-16",
+        "name": "Ukulele",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Ukulele"
+      },
+      {
+        "id": "13-17",
+        "name": "Cello",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Cello"
+      },
+      {
+        "id": "13-18",
+        "name": "Harmonica",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Harmonica"
+      },
+      {
+        "id": "13-19",
+        "name": "Xylophone",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Xylophone"
+      },
+      {
+        "id": "13-20",
+        "name": "Nadaswaram",
+        "categoryId": "13",
+        "image": null,
+        "alt": "Nadaswaram"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Bathroom Essentials",
+    "items": [
+      {
+        "id": "14-01",
+        "name": "Toothbrush",
+        "categoryId": "14",
+        "image": "assets/images/14-01.svg",
+        "alt": "Toothbrush"
+      },
+      {
+        "id": "14-02",
+        "name": "Toothpaste",
+        "categoryId": "14",
+        "image": "assets/images/14-02.svg",
+        "alt": "Toothpaste"
+      },
+      {
+        "id": "14-03",
+        "name": "Soap",
+        "categoryId": "14",
+        "image": "assets/images/14-03.svg",
+        "alt": "Soap"
+      },
+      {
+        "id": "14-04",
+        "name": "Shampoo",
+        "categoryId": "14",
+        "image": "assets/images/14-04.svg",
+        "alt": "Shampoo"
+      },
+      {
+        "id": "14-05",
+        "name": "Towel",
+        "categoryId": "14",
+        "image": "assets/images/14-05.svg",
+        "alt": "Towel"
+      },
+      {
+        "id": "14-06",
+        "name": "Comb",
+        "categoryId": "14",
+        "image": "assets/images/14-06.svg",
+        "alt": "Comb"
+      },
+      {
+        "id": "14-07",
+        "name": "Hair Dryer",
+        "categoryId": "14",
+        "image": "assets/images/14-07.svg",
+        "alt": "Hair Dryer"
+      },
+      {
+        "id": "14-08",
+        "name": "Bucket",
+        "categoryId": "14",
+        "image": "assets/images/14-08.svg",
+        "alt": "Bucket"
+      },
+      {
+        "id": "14-09",
+        "name": "Mug",
+        "categoryId": "14",
+        "image": "assets/images/14-09.svg",
+        "alt": "Mug"
+      },
+      {
+        "id": "14-10",
+        "name": "Mirror",
+        "categoryId": "14",
+        "image": "assets/images/14-10.svg",
+        "alt": "Mirror"
+      },
+      {
+        "id": "14-11",
+        "name": "Showerhead",
+        "categoryId": "14",
+        "image": "assets/images/14-11.svg",
+        "alt": "Showerhead"
+      },
+      {
+        "id": "14-12",
+        "name": "Razor",
+        "categoryId": "14",
+        "image": "assets/images/14-12.svg",
+        "alt": "Razor"
+      },
+      {
+        "id": "14-13",
+        "name": "Handwash",
+        "categoryId": "14",
+        "image": "assets/images/14-13.svg",
+        "alt": "Handwash"
+      },
+      {
+        "id": "14-14",
+        "name": "Toilet Paper",
+        "categoryId": "14",
+        "image": "assets/images/14-14.svg",
+        "alt": "Toilet Paper"
+      },
+      {
+        "id": "14-15",
+        "name": "Bath Sponge",
+        "categoryId": "14",
+        "image": "assets/images/14-15.svg",
+        "alt": "Bath Sponge"
+      },
+      {
+        "id": "14-16",
+        "name": "Body Wash",
+        "categoryId": "14",
+        "image": "assets/images/14-16.svg",
+        "alt": "Body Wash"
+      },
+      {
+        "id": "14-17",
+        "name": "Mouthwash",
+        "categoryId": "14",
+        "image": "assets/images/14-17.svg",
+        "alt": "Mouthwash"
+      },
+      {
+        "id": "14-18",
+        "name": "Toothbrush Holder",
+        "categoryId": "14",
+        "image": "assets/images/14-18.svg",
+        "alt": "Toothbrush Holder"
+      },
+      {
+        "id": "14-19",
+        "name": "Shower Curtain",
+        "categoryId": "14",
+        "image": "assets/images/14-19.svg",
+        "alt": "Shower Curtain"
+      },
+      {
+        "id": "14-20",
+        "name": "Toilet Brush",
+        "categoryId": "14",
+        "image": "assets/images/14-20.svg",
+        "alt": "Toilet Brush"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Tools and Hardware",
+    "items": [
+      {
+        "id": "15-01",
+        "name": "Hammer",
+        "categoryId": "15",
+        "image": "assets/images/15-01.svg",
+        "alt": "Hammer"
+      },
+      {
+        "id": "15-02",
+        "name": "Screwdriver",
+        "categoryId": "15",
+        "image": "assets/images/15-02.svg",
+        "alt": "Screwdriver"
+      },
+      {
+        "id": "15-03",
+        "name": "Spanner",
+        "categoryId": "15",
+        "image": "assets/images/15-03.svg",
+        "alt": "Spanner"
+      },
+      {
+        "id": "15-04",
+        "name": "Pliers",
+        "categoryId": "15",
+        "image": "assets/images/15-04.svg",
+        "alt": "Pliers"
+      },
+      {
+        "id": "15-05",
+        "name": "Drill",
+        "categoryId": "15",
+        "image": "assets/images/15-05.svg",
+        "alt": "Drill"
+      },
+      {
+        "id": "15-06",
+        "name": "Saw",
+        "categoryId": "15",
+        "image": "assets/images/15-06.svg",
+        "alt": "Saw"
+      },
+      {
+        "id": "15-07",
+        "name": "Measuring Tape",
+        "categoryId": "15",
+        "image": "assets/images/15-07.svg",
+        "alt": "Measuring Tape"
+      },
+      {
+        "id": "15-08",
+        "name": "Axe",
+        "categoryId": "15",
+        "image": "assets/images/15-08.svg",
+        "alt": "Axe"
+      },
+      {
+        "id": "15-09",
+        "name": "Shovel",
+        "categoryId": "15",
+        "image": "assets/images/15-09.svg",
+        "alt": "Shovel"
+      },
+      {
+        "id": "15-10",
+        "name": "Ladder",
+        "categoryId": "15",
+        "image": "assets/images/15-10.svg",
+        "alt": "Ladder"
+      },
+      {
+        "id": "15-11",
+        "name": "G-Clamp",
+        "categoryId": "15",
+        "image": "assets/images/15-11.svg",
+        "alt": "G-Clamp"
+      },
+      {
+        "id": "15-12",
+        "name": "Chisel",
+        "categoryId": "15",
+        "image": "assets/images/15-12.svg",
+        "alt": "Chisel"
+      },
+      {
+        "id": "15-13",
+        "name": "Nail",
+        "categoryId": "15",
+        "image": "assets/images/15-13.svg",
+        "alt": "Nail"
+      },
+      {
+        "id": "15-14",
+        "name": "Screw",
+        "categoryId": "15",
+        "image": "assets/images/15-14.svg",
+        "alt": "Screw"
+      },
+      {
+        "id": "15-15",
+        "name": "Bolt",
+        "categoryId": "15",
+        "image": "assets/images/15-15.svg",
+        "alt": "Bolt"
+      },
+      {
+        "id": "15-16",
+        "name": "Paint Roller",
+        "categoryId": "15",
+        "image": "assets/images/15-16.svg",
+        "alt": "Paint Roller"
+      },
+      {
+        "id": "15-17",
+        "name": "Paintbrush",
+        "categoryId": "15",
+        "image": "assets/images/15-17.svg",
+        "alt": "Paintbrush"
+      },
+      {
+        "id": "15-18",
+        "name": "Spirit Level",
+        "categoryId": "15",
+        "image": "assets/images/15-18.svg",
+        "alt": "Spirit Level"
+      },
+      {
+        "id": "15-19",
+        "name": "Allen Key",
+        "categoryId": "15",
+        "image": "assets/images/15-19.svg",
+        "alt": "Allen Key"
+      },
+      {
+        "id": "15-20",
+        "name": "Toolbox",
+        "categoryId": "15",
+        "image": "assets/images/15-20.svg",
+        "alt": "Toolbox"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Flowers",
+    "items": [
+      {
+        "id": "16-01",
+        "name": "Rose",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Rose"
+      },
+      {
+        "id": "16-02",
+        "name": "Lotus",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Lotus"
+      },
+      {
+        "id": "16-03",
+        "name": "Sunflower",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Sunflower"
+      },
+      {
+        "id": "16-04",
+        "name": "Jasmine",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Jasmine"
+      },
+      {
+        "id": "16-05",
+        "name": "Hibiscus",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Hibiscus"
+      },
+      {
+        "id": "16-06",
+        "name": "Lily",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Lily"
+      },
+      {
+        "id": "16-07",
+        "name": "Tulip",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Tulip"
+      },
+      {
+        "id": "16-08",
+        "name": "Orchid",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Orchid"
+      },
+      {
+        "id": "16-09",
+        "name": "Marigold",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Marigold"
+      },
+      {
+        "id": "16-10",
+        "name": "Lavender",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Lavender"
+      },
+      {
+        "id": "16-11",
+        "name": "Daisy",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Daisy"
+      },
+      {
+        "id": "16-12",
+        "name": "Chrysanthemum",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Chrysanthemum"
+      },
+      {
+        "id": "16-13",
+        "name": "Daffodil",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Daffodil"
+      },
+      {
+        "id": "16-14",
+        "name": "Magnolia",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Magnolia"
+      },
+      {
+        "id": "16-15",
+        "name": "Bluebell",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Bluebell"
+      },
+      {
+        "id": "16-16",
+        "name": "Bougainvillea",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Bougainvillea"
+      },
+      {
+        "id": "16-17",
+        "name": "Poppy",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Poppy"
+      },
+      {
+        "id": "16-18",
+        "name": "Dahlia",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Dahlia"
+      },
+      {
+        "id": "16-19",
+        "name": "Periwinkle",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Periwinkle"
+      },
+      {
+        "id": "16-20",
+        "name": "Carnation",
+        "categoryId": "16",
+        "image": null,
+        "alt": "Carnation"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Indian Food",
+    "items": [
+      {
+        "id": "17-01",
+        "name": "Idli",
+        "categoryId": "17",
+        "image": "assets/images/17-01.svg",
+        "alt": "Idli"
+      },
+      {
+        "id": "17-02",
+        "name": "Dosa",
+        "categoryId": "17",
+        "image": "assets/images/17-02.svg",
+        "alt": "Dosa"
+      },
+      {
+        "id": "17-03",
+        "name": "Pongal",
+        "categoryId": "17",
+        "image": "assets/images/17-03.svg",
+        "alt": "Pongal"
+      },
+      {
+        "id": "17-04",
+        "name": "Vada",
+        "categoryId": "17",
+        "image": "assets/images/17-04.svg",
+        "alt": "Vada"
+      },
+      {
+        "id": "17-05",
+        "name": "Poori",
+        "categoryId": "17",
+        "image": "assets/images/17-05.svg",
+        "alt": "Poori"
+      },
+      {
+        "id": "17-06",
+        "name": "Chapati",
+        "categoryId": "17",
+        "image": "assets/images/17-06.svg",
+        "alt": "Chapati"
+      },
+      {
+        "id": "17-07",
+        "name": "Biryani",
+        "categoryId": "17",
+        "image": "assets/images/17-07.svg",
+        "alt": "Biryani"
+      },
+      {
+        "id": "17-08",
+        "name": "Parotta",
+        "categoryId": "17",
+        "image": "assets/images/17-08.svg",
+        "alt": "Parotta"
+      },
+      {
+        "id": "17-09",
+        "name": "Samosa",
+        "categoryId": "17",
+        "image": "assets/images/17-09.svg",
+        "alt": "Samosa"
+      },
+      {
+        "id": "17-10",
+        "name": "Kothu Parotta",
+        "categoryId": "17",
+        "image": "assets/images/17-10.svg",
+        "alt": "Kothu Parotta"
+      },
+      {
+        "id": "17-11",
+        "name": "Upma",
+        "categoryId": "17",
+        "image": "assets/images/17-11.svg",
+        "alt": "Upma"
+      },
+      {
+        "id": "17-12",
+        "name": "Pani Puri",
+        "categoryId": "17",
+        "image": "assets/images/17-12.svg",
+        "alt": "Pani Puri"
+      },
+      {
+        "id": "17-13",
+        "name": "Appam",
+        "categoryId": "17",
+        "image": "assets/images/17-13.svg",
+        "alt": "Appam"
+      },
+      {
+        "id": "17-14",
+        "name": "Idiyappam",
+        "categoryId": "17",
+        "image": "assets/images/17-14.svg",
+        "alt": "Idiyappam"
+      },
+      {
+        "id": "17-15",
+        "name": "Puttu",
+        "categoryId": "17",
+        "image": "assets/images/17-15.svg",
+        "alt": "Puttu"
+      },
+      {
+        "id": "17-16",
+        "name": "Rasam",
+        "categoryId": "17",
+        "image": "assets/images/17-16.svg",
+        "alt": "Rasam"
+      },
+      {
+        "id": "17-17",
+        "name": "Sambar",
+        "categoryId": "17",
+        "image": "assets/images/17-17.svg",
+        "alt": "Sambar"
+      },
+      {
+        "id": "17-18",
+        "name": "Dal",
+        "categoryId": "17",
+        "image": "assets/images/17-18.svg",
+        "alt": "Dal"
+      },
+      {
+        "id": "17-19",
+        "name": "Pulao",
+        "categoryId": "17",
+        "image": "assets/images/17-19.svg",
+        "alt": "Pulao"
+      },
+      {
+        "id": "17-20",
+        "name": "Paneer Butter Masala",
+        "categoryId": "17",
+        "image": "assets/images/17-20.svg",
+        "alt": "Paneer Butter Masala"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Desserts and Sweets",
+    "items": [
+      {
+        "id": "18-01",
+        "name": "Ice Cream",
+        "categoryId": "18",
+        "image": "assets/images/18-01.svg",
+        "alt": "Ice Cream"
+      },
+      {
+        "id": "18-02",
+        "name": "Chocolate",
+        "categoryId": "18",
+        "image": "assets/images/18-02.svg",
+        "alt": "Chocolate"
+      },
+      {
+        "id": "18-03",
+        "name": "Cake",
+        "categoryId": "18",
+        "image": "assets/images/18-03.svg",
+        "alt": "Cake"
+      },
+      {
+        "id": "18-04",
+        "name": "Brownie",
+        "categoryId": "18",
+        "image": "assets/images/18-04.svg",
+        "alt": "Brownie"
+      },
+      {
+        "id": "18-05",
+        "name": "Doughnut",
+        "categoryId": "18",
+        "image": "assets/images/18-05.svg",
+        "alt": "Doughnut"
+      },
+      {
+        "id": "18-06",
+        "name": "Cupcake",
+        "categoryId": "18",
+        "image": "assets/images/18-06.svg",
+        "alt": "Cupcake"
+      },
+      {
+        "id": "18-07",
+        "name": "Pudding",
+        "categoryId": "18",
+        "image": "assets/images/18-07.svg",
+        "alt": "Pudding"
+      },
+      {
+        "id": "18-08",
+        "name": "Gulab Jamun",
+        "categoryId": "18",
+        "image": "assets/images/18-08.svg",
+        "alt": "Gulab Jamun"
+      },
+      {
+        "id": "18-09",
+        "name": "Jalebi",
+        "categoryId": "18",
+        "image": "assets/images/18-09.svg",
+        "alt": "Jalebi"
+      },
+      {
+        "id": "18-10",
+        "name": "Laddu",
+        "categoryId": "18",
+        "image": "assets/images/18-10.svg",
+        "alt": "Laddu"
+      },
+      {
+        "id": "18-11",
+        "name": "Mysore Pak",
+        "categoryId": "18",
+        "image": "assets/images/18-11.svg",
+        "alt": "Mysore Pak"
+      },
+      {
+        "id": "18-12",
+        "name": "Halwa",
+        "categoryId": "18",
+        "image": "assets/images/18-12.svg",
+        "alt": "Halwa"
+      },
+      {
+        "id": "18-13",
+        "name": "Rasgulla",
+        "categoryId": "18",
+        "image": "assets/images/18-13.svg",
+        "alt": "Rasgulla"
+      },
+      {
+        "id": "18-14",
+        "name": "Jangiri",
+        "categoryId": "18",
+        "image": "assets/images/18-14.svg",
+        "alt": "Jangiri"
+      },
+      {
+        "id": "18-15",
+        "name": "Payasam",
+        "categoryId": "18",
+        "image": "assets/images/18-15.svg",
+        "alt": "Payasam"
+      },
+      {
+        "id": "18-16",
+        "name": "Kulfi",
+        "categoryId": "18",
+        "image": "assets/images/18-16.svg",
+        "alt": "Kulfi"
+      },
+      {
+        "id": "18-17",
+        "name": "Falooda",
+        "categoryId": "18",
+        "image": "assets/images/18-17.svg",
+        "alt": "Falooda"
+      },
+      {
+        "id": "18-18",
+        "name": "Cheesecake",
+        "categoryId": "18",
+        "image": "assets/images/18-18.svg",
+        "alt": "Cheesecake"
+      },
+      {
+        "id": "18-19",
+        "name": "Macaron",
+        "categoryId": "18",
+        "image": "assets/images/18-19.svg",
+        "alt": "Macaron"
+      },
+      {
+        "id": "18-20",
+        "name": "Waffle",
+        "categoryId": "18",
+        "image": "assets/images/18-20.svg",
+        "alt": "Waffle"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Professions",
+    "items": [
+      {
+        "id": "19-01",
+        "name": "Doctor",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Doctor"
+      },
+      {
+        "id": "19-02",
+        "name": "Police Officer",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Police Officer"
+      },
+      {
+        "id": "19-03",
+        "name": "Teacher",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Teacher"
+      },
+      {
+        "id": "19-04",
+        "name": "Firefighter",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Firefighter"
+      },
+      {
+        "id": "19-05",
+        "name": "Pilot",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Pilot"
+      },
+      {
+        "id": "19-06",
+        "name": "Chef",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Chef"
+      },
+      {
+        "id": "19-07",
+        "name": "Farmer",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Farmer"
+      },
+      {
+        "id": "19-08",
+        "name": "Photographer",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Photographer"
+      },
+      {
+        "id": "19-09",
+        "name": "Carpenter",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Carpenter"
+      },
+      {
+        "id": "19-10",
+        "name": "Electrician",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Electrician"
+      },
+      {
+        "id": "19-11",
+        "name": "Plumber",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Plumber"
+      },
+      {
+        "id": "19-12",
+        "name": "Scientist",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Scientist"
+      },
+      {
+        "id": "19-13",
+        "name": "Nurse",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Nurse"
+      },
+      {
+        "id": "19-14",
+        "name": "Soldier",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Soldier"
+      },
+      {
+        "id": "19-15",
+        "name": "Lawyer",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Lawyer"
+      },
+      {
+        "id": "19-16",
+        "name": "Mechanic",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Mechanic"
+      },
+      {
+        "id": "19-17",
+        "name": "Architect",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Architect"
+      },
+      {
+        "id": "19-18",
+        "name": "Barber",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Barber"
+      },
+      {
+        "id": "19-19",
+        "name": "Painter",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Painter"
+      },
+      {
+        "id": "19-20",
+        "name": "Dentist",
+        "categoryId": "19",
+        "image": null,
+        "alt": "Dentist"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Buildings and Public Places",
+    "items": [
+      {
+        "id": "20-01",
+        "name": "Hospital",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Hospital"
+      },
+      {
+        "id": "20-02",
+        "name": "School",
+        "categoryId": "20",
+        "image": null,
+        "alt": "School"
+      },
+      {
+        "id": "20-03",
+        "name": "Airport",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Airport"
+      },
+      {
+        "id": "20-04",
+        "name": "Railway Station",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Railway Station"
+      },
+      {
+        "id": "20-05",
+        "name": "Police Station",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Police Station"
+      },
+      {
+        "id": "20-06",
+        "name": "Cinema Theatre",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Cinema Theatre"
+      },
+      {
+        "id": "20-07",
+        "name": "Temple",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Temple"
+      },
+      {
+        "id": "20-08",
+        "name": "Church",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Church"
+      },
+      {
+        "id": "20-09",
+        "name": "Mosque",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Mosque"
+      },
+      {
+        "id": "20-10",
+        "name": "Restaurant",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Restaurant"
+      },
+      {
+        "id": "20-11",
+        "name": "Hotel",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Hotel"
+      },
+      {
+        "id": "20-12",
+        "name": "Library",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Library"
+      },
+      {
+        "id": "20-13",
+        "name": "Museum",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Museum"
+      },
+      {
+        "id": "20-14",
+        "name": "Shopping Mall",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Shopping Mall"
+      },
+      {
+        "id": "20-15",
+        "name": "Supermarket",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Supermarket"
+      },
+      {
+        "id": "20-16",
+        "name": "Bank",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Bank"
+      },
+      {
+        "id": "20-17",
+        "name": "Stadium",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Stadium"
+      },
+      {
+        "id": "20-18",
+        "name": "Zoo",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Zoo"
+      },
+      {
+        "id": "20-19",
+        "name": "Post Office",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Post Office"
+      },
+      {
+        "id": "20-20",
+        "name": "Bus Station",
+        "categoryId": "20",
+        "image": null,
+        "alt": "Bus Station"
+      }
+    ]
+  }
+]

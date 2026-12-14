@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: 400 unique words, exactly 20 each; included asset paths exist
+ok 1 - 400 unique words, exactly 20 each; included asset paths exist
+  ---
+  duration_ms: 2.553138
+  type: 'test'
+  ...
+# Subtest: shuffle: each player exactly once and multiple first speakers
+ok 2 - shuffle: each player exactly once and multiple first speakers
+  ---
+  duration_ms: 5.902777
+  type: 'test'
+  ...
+# Subtest: only host starts, no start with <3 players
+ok 3 - only host starts, no start with <3 players
+  ---
+  duration_ms: 1.837538
+  type: 'test'
+  ...
+# Subtest: private role and public projection do not leak answer or tokens
+ok 4 - private role and public projection do not leak answer or tokens
+  ---
+  duration_ms: 0.502322
+  type: 'test'
+  ...
+# Subtest: ready and turn order reject premature, duplicate and wrong-speaker actions
+ok 5 - ready and turn order reject premature, duplicate and wrong-speaker actions
+  ---
+  duration_ms: 0.527829
+  type: 'test'
+  ...
+# Subtest: correct team scoring for 3 through 12 players
+ok 6 - correct team scoring for 3 through 12 players
+  ---
+  duration_ms: 2.413589
+  type: 'test'
+  ...
+# Subtest: escape scoring, self vote and duplicate vote rejection
+ok 7 - escape scoring, self vote and duplicate vote rejection
+  ---
+  duration_ms: 0.40105
+  type: 'test'
+  ...
+# Subtest: tie gives impostor full pool
+ok 8 - tie gives impostor full pool
+  ---
+  duration_ms: 0.384204
+  type: 'test'
+  ...
+# Subtest: cumulative score and idempotent settlement, no word repeats
+ok 9 - cumulative score and idempotent settlement, no word repeats
+  ---
+  duration_ms: 0.597905
+  type: 'test'
+  ...
+# Subtest: disconnect pauses, reconnection resumes; host-only end preserves points
+ok 10 - disconnect pauses, reconnection resumes; host-only end preserves points
+  ---
+  duration_ms: 0.573037
+  type: 'test'
+  ...
+# Subtest: fixed round limit; new match resets explicitly
+ok 11 - fixed round limit; new match resets explicitly
+  ---
+  duration_ms: 0.55475
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 84.086176
